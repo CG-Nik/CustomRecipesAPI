@@ -341,6 +341,8 @@ namespace CustomRecipesAPI
             {
                 typeof(MouldDefinition).GetField("allowedMaterials", BindingFlags.Instance | BindingFlags.NonPublic).SetValue(mouldDefinition, itemSet);
             }
+
+            AddItemsToFilters();
         }
 
         public static void FixSmeltingRecipeInspectorValues(SmeltingRecipe smeltingRecipe, Item[] inputs, Item[] outputs)
